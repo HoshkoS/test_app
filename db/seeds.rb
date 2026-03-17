@@ -4,6 +4,11 @@
 #
 # Example:
 #
-#   ["Action", "Comedy", "Drama", "Horror"].each do |genre_name|
-#     MovieGenre.find_or_create_by!(name: genre_name)
-#   end
+genders = ["male", "female"]
+animals = ["monkey", "squirrel", "penguin", "lion"]
+
+3.times do
+  animals.each do |animal_species|
+    Animal.create(species: animal_species, age: rand(1..20), sex: genders.sample)
+  end
+end
